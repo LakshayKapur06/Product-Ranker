@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "max_train_queries": 5000,
+  "max_test_queries": 2000,
+  "validation_fraction": 0.2,
+  "max_features": 20000,
+  "n_estimators": 100,
+  "threads": 2,
+  "semantic_path": "data/models/all-MiniLM-L6-v2",
+  "semantic_text_mode": "title",
+  "text_mode": "rich"
+}
