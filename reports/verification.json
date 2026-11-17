@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-14T10:39:06.864643+00:00",
+  "python": "3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:58) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "checks": {
+    "tests": {
+      "command": [
+        "C:\\Users\\laksh\\Dev\\voicecart-ml-pipeline\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "tests",
+        "-q",
+        "--junitxml=.local/verification/pytest.xml"
+      ],
+      "exit_code": 0,
+      "output": ".local/verification/tests.txt"
+    },
+    "lint": {
+      "command": [
+        "C:\\Users\\laksh\\Dev\\voicecart-ml-pipeline\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "src",
+        "tests",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "output": ".local/verification/lint.txt"
+    },
+    "format": {
+      "command": [
+        "C:\\Users\\laksh\\Dev\\voicecart-ml-pipeline\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src",
+        "tests",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "output": ".local/verification/format.txt"
+    },
+    "security_scan": {
+      "command": [
+        "C:\\Users\\laksh\\Dev\\voicecart-ml-pipeline\\.venv\\Scripts\\python.exe",
+        "-m",
+        "bandit",
+        "-r",
+        "src",
+        "-f",
+        "json",
+        "-o",
+        ".local/verification/bandit.json"
+      ],
+      "exit_code": 1,
+      "output": ".local/verification/security_scan.txt"
+    },
+    "dependency_consistency": {
+      "command": [
+        "C:\\Users\\laksh\\Dev\\voicecart-ml-pipeline\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 1,
+      "output": ".local/verification/dependency_consistency.txt"
+    },
+    "wheel_build": {
+      "command": [
+        "C:\\Users\\laksh\\Dev\\voicecart-ml-pipeline\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "wheel",
+        "--no-deps",
+        "--no-build-isolation",
+        "--no-index",
+        "--cache-dir",
+        ".local/pip-cache",
+        ".",
+        "--wheel-dir",
+        ".local/dist"
+      ],
+      "exit_code": 0,
+      "output": ".local/verification/wheel_build.txt"
+    },
+    "cli_help": {
+      "command": [
+        "C:\\Users\\laksh\\Dev\\voicecart-ml-pipeline\\.venv\\Scripts\\python.exe",
+        "-m",
+        "product_ranker",
+        "--help"
+      ],
+      "exit_code": 0,
+      "output": ".local/verification/cli_help.txt"
+    }
+  },
+  "scientific_dependencies": {
+    "numpy": null,
+    "pandas": null,
+    "pyarrow": null,
+    "scikit-learn": null,
+    "lightgbm": null,
+    "sentence-transformers": null
+  },
+  "tool_versions": {
+    "pytest": "9.1.1",
+    "ruff": "0.14.2",
+    "bandit": "1.9.4",
+    "pip": "25.3",
+    "setuptools": "84.0.0"
+  },
+  "source_sha256": {
+    "configs/smoke.json": "9dee47d52933ad19c18ae347045040a68962581d522664ac21d35226ca3877df",
+    "notebooks/results_review.ipynb": "5850fa4c6dd21a0caa1ea654ac50c61b9f1ffa911555d6557af1f0c0904906b0",
+    "pyproject.toml": "ffa9a6bfcdd5f62198bbe715deebf1293c697c456d4b26919d72bec73a32d63e",
+    "scripts/verify.py": "1d7e2848972c93a3e75d9aae65342648d57c4c9401ae0a9dbec6d0b33e5ebf36",
+    "src/product_ranker/__init__.py": "4e9313d09366cfa3f894080220b4f5d5b9dcee47dd2a0d0778c02ed5f63340ba",
+    "src/product_ranker/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/product_ranker/artifacts.py": "c5cb6701163017a89ac43481c5b9bf8649f5b4fbe940c56acfdaec5a9701f2fd",
+    "src/product_ranker/bandits.py": "2a09305f6849e598cbb631931ae3c617c64919b5963fecbdfd873f0dcf176707",
+    "src/product_ranker/cli.py": "722afe07f86a6f2348355db010949e40a9916c6bdfee67deaf0c94de1379c3d4",
+    "src/product_ranker/contracts.py": "25c5e018c1b3f6017715d29ab831d72a5d90f202d3c00ac5ac46bb060e1662e5",
+    "src/product_ranker/data.py": "7466d03d3797ef8c5531a53bd4c3c38ca38a83e24afff64e6f02a9270e6ef2b5",
+    "src/product_ranker/experiment.py": "e43740e4df7f037062aeaf9ee817b2dabab215b33bc8a7e2afa6f58a9e0bc976",
+    "src/product_ranker/features.py": "0965a07c78d67e7e38a7107c33c50dc992f0425e104aa42de2c160752c7f6aca",
+    "src/product_ranker/integration.py": "f40e356ef6b564e8aae5dce6354732b6a25b9d4f88a5685b2b4c183411488da0",
+    "src/product_ranker/metrics.py": "d9227b9fb7c47a0489b5e27907011e6323b360ea792c890c75cc680c145799b9",
+    "src/product_ranker/models.py": "f3d1833253683f20b93a9f80c53eeec3b756d3eca2141215627452260eb8941c",
+    "src/product_ranker/study.py": "9c33d273e20e2cabe59cc9b6091ec98c2ec0a77db8dce2e42d3104dc7d929c34",
+    "tests/test_bandits.py": "1c32a588f4884547e20e0f25f0765c40238e3ebe497845fc9e3336e38d578697",
+    "tests/test_contracts.py": "cf22af6381717d981b84437881f48bbd31d097237fecce5319247e6cd88eef62",
+    "tests/test_data.py": "ab9bd20314a01d6e7a948e2f431230c1f4d8707e3974a8fcc9f5ea753bc78e5c",
+    "tests/test_io.py": "66b39b4f3b151404046487e5e5ef145727f1e9d2914ab996adbfbd14f0b7fdca",
+    "tests/test_metrics.py": "fe65472536b17c4264ea5dd54580984c648d869d8d4e70bc0f37f7954c7b8e89",
+    "tests/test_pipeline_core.py": "44e33dd0f0ad560f94e5418d1e135552511ebea2b0c3274044e9ecb75d6d4116",
+    "tests/test_scientific.py": "7081a4def25da87342dc06f64215c58f680357abd96937186468f2c385dab55f"
+  },
+  "real_experiments": "not run by this verifier; inspect experiment manifests separately",
+  "default_data_files_present": {
+    "shopping_queries_dataset_examples.parquet": false,
+    "shopping_queries_dataset_products.parquet": false
+  },
+  "documentation": {
+    "status": "passed",
+    "local_links": 89,
+    "notebook_code_cells_parsed": 3
+  },
+  "empirical_acceptance": "incomplete: real experiments and scientific runtime checks must run separately"
+}

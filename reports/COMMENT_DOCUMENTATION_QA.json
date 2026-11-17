@@ -1,0 +1,187 @@
+{
+  "timestamp": "2026-11-14T17:52:37.289220+00:00",
+  "scope": "beginner-friendly comments/docstrings and syntax examples",
+  "python_files": [
+    {
+      "path": "scripts/verify.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "f26b9d177b4f520db91d45cb2d40a5dc7382f4582bb45113c7ad50f677020e96",
+      "after_sha256": "1497184232256afc856488c89d76def6789d56d7af1689aa4df419c9ebcaa4a6"
+    },
+    {
+      "path": "src/product_ranker/__init__.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "4140d278609e0befb4402bd083afd9fbd4ff8803b234ffea4cc587e106230c26",
+      "after_sha256": "eff116a69bc5d8ee487df160dbbbf79e48e22a06c27f5a1b06e6f9e58bfa68cb"
+    },
+    {
+      "path": "src/product_ranker/__main__.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "21fe19cd692909f3a78dc70eebe1b5b760edc89c7e4b4f7d7af7698e93f075e9",
+      "after_sha256": "a42ba740243d01a07af26f6663846afa9e3fe3a26565846083eadd9f7f464379"
+    },
+    {
+      "path": "src/product_ranker/artifacts.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "9aa573e702b65dc5cf9a2d47030d2de3e97fbadf85b9213df5e6ab447472d644",
+      "after_sha256": "3298fdf9bf1e964e7899887c32ca7fa220bf2c6b1ea0b02b4e3426c2909911b6"
+    },
+    {
+      "path": "src/product_ranker/bandits.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "a8fd32435401031ea4aadd0584fd4212e07c225b49afb288382bbcfecacaa511",
+      "after_sha256": "c213a477929b343ce461cf3b3b7f1e83a86d338452e2a362f710cb60a3798373"
+    },
+    {
+      "path": "src/product_ranker/cli.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "4a4ad407313a1d4e271693582b0c475e63aae03a0225e891d86b19d63e0c64dd",
+      "after_sha256": "2429c9a9bec1759baa5ad418909c77a530ece6f7675fff4697fbc820ea772320"
+    },
+    {
+      "path": "src/product_ranker/contracts.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "d984067cef55c9aa866f67a720848d2cdbd1b88d497eaa99224b78f5692cc603",
+      "after_sha256": "95007603fbf2695fbddeff8923c07e48964a648c8393704e54958f556dde6681"
+    },
+    {
+      "path": "src/product_ranker/data.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "931c942268ed0eb5bdc9e8732e79e9406a90a38243de1e4b1ef3ca226c87568f",
+      "after_sha256": "f136865b4a3f22dfbc1dff29266ece59fd245e316a305471d20f5b731b6bdf1d"
+    },
+    {
+      "path": "src/product_ranker/experiment.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "0b142db4ed0bd97ca46e647f921973c6a0dff3356c4bf7a13782ae11d17f3789",
+      "after_sha256": "cf285f128d9361aa79a1444432039f3e9db56ea2c391a8be0b44de1185b282b5"
+    },
+    {
+      "path": "src/product_ranker/features.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "25b126ff638feb1fae826311547eaedcd1b9b1db696802d80a332a0af931e3d6",
+      "after_sha256": "f0cae76e470b237f0a254b30617db1a0c4df318bfedeacf2858e6833f8f56fe2"
+    },
+    {
+      "path": "src/product_ranker/integration.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "97266c4725e3c1c16732185bc799ca14af53951d562e2b26c2387d7339f033fb",
+      "after_sha256": "c37f6dd0329c14aad4b7fdef079c863747c861b20b3d190b9704707d66525834"
+    },
+    {
+      "path": "src/product_ranker/metrics.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "6f239aed08b974432647e5b4d323b52db2549622e9415711b62b6b6cb99307f9",
+      "after_sha256": "0f5a2a6b134742797773eaad356fd4304bb647ddbf5c1785728b1b262e01ed39"
+    },
+    {
+      "path": "src/product_ranker/models.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "0dccae11aeaf1f2a98122bccf6301b5a57feb5b10788e00cfa55311f17a5966e",
+      "after_sha256": "ee07efb5da5d88a37ac4691d3f47036eeac00313b4dd96723c68adb6cf509c59"
+    },
+    {
+      "path": "src/product_ranker/study.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "832af1f51453429b0fdd4e111ff55dc2cd38da060fc515ddb26299c048e6b333",
+      "after_sha256": "7ead760d23acdf26cde0b319f853bc537b3b29c17bf43518e4a456dfba11b368"
+    },
+    {
+      "path": "tests/test_bandits.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "0b3eeec52adaea8c049fb94315b4807de4b14a310b330dd6e23da6c2c596657d",
+      "after_sha256": "227f90f72b790099a21cca2f8b76e76ebeb3f06ac796b5495c406c8f99b41055"
+    },
+    {
+      "path": "tests/test_contracts.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "b43a884f7d7b0cff89934dec0e41df6952e5bf0d7f4623aef663fc30ee32bd5a",
+      "after_sha256": "a78b605d8a86624ffdeb5f67e236349811d4ad1b1ebb17fc40b5c2d2ba2a19aa"
+    },
+    {
+      "path": "tests/test_data.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "3642962cf4e3d95c8017595f7c1de107d9e133e2d01bf05e298c31e9da91c553",
+      "after_sha256": "0e780b3e1c59a3a2ab8e3b7415edaff6c098f0ffcd5f0017abb878a43b1812be"
+    },
+    {
+      "path": "tests/test_io.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "2a9f1e7b81696d0a0bd562a0dd42fcc50e29315ce1f3cc9889a2f3f2639e3b44",
+      "after_sha256": "7c7a50213a206a69a486ca7fe89d4d063d772cee5bc1266e2d5d5c35627058e4"
+    },
+    {
+      "path": "tests/test_metrics.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "e49ee45c83db2d0acbc5affcfc59b26bf22ef0211169bbd927d960416bb24b36",
+      "after_sha256": "cfc50cb70bc25c926909702244297881064c545005dcb7bc18e186abe133ba86"
+    },
+    {
+      "path": "tests/test_pipeline_core.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "b307d66d3570517ab40d15bdebd7eaac6885c2b14b052b95013823cc3ba5e874",
+      "after_sha256": "d247c81bec9c9d2ab520660f8bf987ec92a06b8d22dbd12eccb45f2432763a31"
+    },
+    {
+      "path": "tests/test_scientific.py",
+      "executable_ast_unchanged": true,
+      "before_sha256": "99a0c56d29877745b05610239cb1350bd6ff322491ab0eb655ad582dd6222494",
+      "after_sha256": "1a85bc46362c9a4e02b3781f5c8788eb9deca3c6fa5935b369eccffe9fb76bd6"
+    }
+  ],
+  "functions_documented": 115,
+  "classes_documented": 19,
+  "missing_documentation": [],
+  "toml_values_unchanged": true,
+  "notebook_code_cells_unchanged": 3,
+  "checks": {
+    "lint": {
+      "command": [
+        "C:\\Users\\laksh\\Dev\\voicecart-ml-pipeline\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "src",
+        "tests",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "output": "All checks passed!\n"
+    },
+    "format": {
+      "command": [
+        "C:\\Users\\laksh\\Dev\\voicecart-ml-pipeline\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src",
+        "tests",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "output": "21 files already formatted\n"
+    },
+    "tests": {
+      "command": [
+        "C:\\Users\\laksh\\Dev\\voicecart-ml-pipeline\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "tests",
+        "-q"
+      ],
+      "exit_code": 0,
+      "output": "..........ss.......................................ss           [100%]\n49 passed, 4 skipped, 9 subtests passed in 0.58s\n"
+    }
+  },
+  "limitations": [
+    "Only comments/docstrings changed; Python introspection documentation intentionally differs.",
+    "Four scientific tests still skip; this pass adds no trained-model or real-data result.",
+    "Generated files and third-party environment packages are outside the documentation pass."
+  ],
+  "documentation_check": {
+    "status": "passed",
+    "local_links": 96,
+    "notebook_code_cells_parsed": 3
+  }
+}
