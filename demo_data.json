@@ -1,0 +1,1139 @@
+{
+  "cases": [
+    {
+      "query": "small utility trailer for car",
+      "candidates": [
+        {
+          "id": "B000NBEA8E",
+          "title": "Agri-Fab 45-0101 750-Pound Max Utility Tow Behind Dump Cart, Black",
+          "label": "E",
+          "features": [
+            0.16634473787421608,
+            0.0061759119272335105,
+            0.2,
+            0.2,
+            0.0,
+            0.0,
+            5.0,
+            13.0,
+            0.0,
+            0.4266636073589325
+          ]
+        },
+        {
+          "id": "B00132CG4M",
+          "title": "Official GORILLA-LIFT, 2-Sided Tailgate Utility Trailer Gate & Ramp Lift Assist System",
+          "label": "E",
+          "features": [
+            0.29022648662422934,
+            0.18059927855042343,
+            0.4,
+            0.6,
+            0.0,
+            0.0,
+            5.0,
+            12.0,
+            0.0,
+            0.37430980801582336
+          ]
+        },
+        {
+          "id": "B001OCTKEA",
+          "title": "Dee Zee DZ91717P Poly Triangle Trailer Box",
+          "label": "C",
+          "features": [
+            0.3069184058349251,
+            0.17083332847205807,
+            0.2,
+            0.4,
+            0.0,
+            0.0,
+            5.0,
+            7.0,
+            0.0,
+            0.3943689465522766
+          ]
+        },
+        {
+          "id": "B008CE0TN4",
+          "title": "MaxxHaul 70225 Trailer Dolly with 12\" Pneumatic Tires - 600 Lb. Maximum Capacity",
+          "label": "E",
+          "features": [
+            0.2068313869443899,
+            0.08997682743875168,
+            0.2,
+            0.4,
+            0.0,
+            0.0,
+            5.0,
+            12.0,
+            0.0,
+            0.41829997301101685
+          ]
+        },
+        {
+          "id": "B008CE0W5Y",
+          "title": "MAXXHAUL 70205 12V All LED Submersible Trailer Light Kit , Red",
+          "label": "C",
+          "features": [
+            0.25260030589089566,
+            0.004615882203854476,
+            0.2,
+            0.2,
+            0.0,
+            0.0,
+            5.0,
+            10.0,
+            0.0,
+            0.2901461124420166
+          ]
+        },
+        {
+          "id": "B00RJKB2FQ",
+          "title": "MaxxHaul 70214 Powder Coat Black Trailer Spare Tire Carrier",
+          "label": "C",
+          "features": [
+            0.2160597014442547,
+            0.127576814194173,
+            0.2,
+            0.4,
+            0.0,
+            0.0,
+            5.0,
+            9.0,
+            0.0,
+            0.4047374725341797
+          ]
+        },
+        {
+          "id": "B00ULDJWOG",
+          "title": "Strongway Steel ATV Trailer - 1200-Lb. Capacity, 17 Cu. Ft.",
+          "label": "E",
+          "features": [
+            0.19498675938933827,
+            0.0034128547000576463,
+            0.2,
+            0.2,
+            0.0,
+            0.0,
+            5.0,
+            10.0,
+            0.0,
+            0.5937310457229614
+          ]
+        },
+        {
+          "id": "B01FZMOTEA",
+          "title": "Peg Perego Adventure Trailer Ride On, Black",
+          "label": "E",
+          "features": [
+            0.234574511270731,
+            0.0,
+            0.2,
+            0.0,
+            0.0,
+            0.0,
+            5.0,
+            7.0,
+            0.0,
+            0.32640504837036133
+          ]
+        },
+        {
+          "id": "B06Y1QGHVM",
+          "title": "VULCAN Car Tie Down - Flat Hooks - Lasso Style - 2 Inch x 96 Inch, 4 Pack - Classic Yellow - 3,300 Pound Safe Working Load",
+          "label": "C",
+          "features": [
+            0.06724981947435776,
+            0.08927554775241428,
+            0.2,
+            0.6,
+            0.0,
+            0.0,
+            5.0,
+            22.0,
+            0.0,
+            0.3972100615501404
+          ]
+        },
+        {
+          "id": "B06ZXWZNMG",
+          "title": "CZC AUTO 12V LED Magnetic Towing Light Kit for Boat Trailer RV Truck - Magnetic Strength 55 Pounds",
+          "label": "C",
+          "features": [
+            0.18001392809845804,
+            0.07321579120051495,
+            0.4,
+            0.4,
+            0.0,
+            0.0,
+            5.0,
+            16.0,
+            0.0,
+            0.3779463768005371
+          ]
+        },
+        {
+          "id": "B07MJ4NGXD",
+          "title": "12V Trailer Light Kit DOT Certified Utility Trailer Lights for Boat RV Car Easy Assembly with Wire Harness Wafer LED Waterproof Durable All-in-one Tail Light Kit for Under 80 Inch",
+          "label": "C",
+          "features": [
+            0.3670455085954456,
+            0.11263423927017173,
+            0.8,
+            0.6,
+            0.0,
+            0.0,
+            5.0,
+            28.0,
+            0.0,
+            0.42835819721221924
+          ]
+        },
+        {
+          "id": "B07P72DV84",
+          "title": "OKLEAD 400 Lbs Heavy Duty Hitch Mount Cargo Carrier 60\" x 24\" x 14.4\" Folding Cargo Rack Rear Luggage Basket Fits 2\" Receiver for Car SUV Camping Traveling",
+          "label": "E",
+          "features": [
+            0.16475086678153078,
+            0.03530074934388134,
+            0.4,
+            0.4,
+            0.0,
+            0.0,
+            5.0,
+            27.0,
+            0.0,
+            0.43831151723861694
+          ]
+        },
+        {
+          "id": "B07RVPY5KH",
+          "title": "MotoAlliance Impact ATV/UTV Heavy Duty Utility Cart Cargo Trailer 1500lb Capacity 15 cu. ft.",
+          "label": "E",
+          "features": [
+            0.30753549911699396,
+            0.08784551926674791,
+            0.4,
+            0.4,
+            0.0,
+            0.0,
+            5.0,
+            15.0,
+            0.0,
+            0.5350469350814819
+          ]
+        },
+        {
+          "id": "B07W81HFGH",
+          "title": "Ironton 40in. x 48in. Steel Utility Trailer Kit - 1060-Lb. Load Capacity",
+          "label": "E",
+          "features": [
+            0.40956176949392614,
+            0.10464739354823122,
+            0.4,
+            0.6,
+            0.0,
+            0.0,
+            5.0,
+            12.0,
+            0.0,
+            0.5576547980308533
+          ]
+        },
+        {
+          "id": "B07WZSDGMF",
+          "title": "Kohree 12V Led Trailer Light Kit, Boat Submersible Trailer Tail Light Utility Led Trailer Lights and Wiring Kit for Camper Truck RV Marine Snowmobile Under 80 Inch, IP68 Waterproof",
+          "label": "C",
+          "features": [
+            0.34311590638811185,
+            0.18470656897099552,
+            0.6,
+            0.8,
+            0.0,
+            0.0,
+            5.0,
+            24.0,
+            0.0,
+            0.4047952890396118
+          ]
+        },
+        {
+          "id": "B0833NRWWG",
+          "title": "Hydraker 4Pcs Heavy Duty Removable D-Ring Stake Pocket Tie Down Fit for Utility Trailers/Flatbeds with Hitch Pin",
+          "label": "C",
+          "features": [
+            0.143224771388205,
+            0.09468208275506139,
+            0.4,
+            0.4,
+            0.0,
+            0.0,
+            5.0,
+            19.0,
+            0.0,
+            0.3763378858566284
+          ]
+        }
+      ]
+    },
+    {
+      "query": "slip on sandels for men",
+      "candidates": [
+        {
+          "id": "B002F00CZG",
+          "title": "adidas Duramo Slide Sandal,Black/White/Black,11 M US",
+          "label": "E",
+          "features": [
+            0.0,
+            0.019986308116606538,
+            0.0,
+            0.2,
+            0.0,
+            0.0,
+            5.0,
+            9.0,
+            0.0,
+            0.3322387933731079
+          ]
+        },
+        {
+          "id": "B005A0V80Q",
+          "title": "Nike Men's Benassi Just Do It Athletic Sandal, Black, 11 D(M) US",
+          "label": "E",
+          "features": [
+            0.06550230243881144,
+            0.09587080811436575,
+            0.2,
+            0.6,
+            0.0,
+            0.0,
+            5.0,
+            14.0,
+            0.0,
+            0.3965068459510803
+          ]
+        },
+        {
+          "id": "B00DQYS43M",
+          "title": "Sanuk Rounder Tan 8 D (M)",
+          "label": "I",
+          "features": [
+            0.0,
+            0.2584675609556094,
+            0.0,
+            0.4,
+            0.0,
+            0.0,
+            5.0,
+            6.0,
+            0.0,
+            0.1151723638176918
+          ]
+        },
+        {
+          "id": "B015JKX8TU",
+          "title": "DC Men's Bolsa Slide Sandal, Black/Black/Black, 11 D US",
+          "label": "E",
+          "features": [
+            0.06527614801130943,
+            0.02997650009562671,
+            0.2,
+            0.4,
+            0.0,
+            0.0,
+            5.0,
+            10.0,
+            0.0,
+            0.379075288772583
+          ]
+        },
+        {
+          "id": "B01GSTHMNY",
+          "title": "Under Armour Men's Ignite V Slide Sandal, Black (001)/White, 12",
+          "label": "E",
+          "features": [
+            0.07121735613845778,
+            0.013810235677774986,
+            0.2,
+            0.2,
+            0.0,
+            0.0,
+            5.0,
+            12.0,
+            0.0,
+            0.4351148307323456
+          ]
+        },
+        {
+          "id": "B01GSWXG54",
+          "title": "Under Armour Men's Locker III Slide Sandal, Black (001)/Metallic Silver, 12",
+          "label": "E",
+          "features": [
+            0.061019428340559075,
+            0.008785886837176267,
+            0.2,
+            0.2,
+            0.0,
+            0.0,
+            5.0,
+            13.0,
+            0.0,
+            0.34802648425102234
+          ]
+        },
+        {
+          "id": "B01H6NXZNM",
+          "title": "Crocs mens Swiftwater Wave Sandal, Black/Pearl White, 10 M US",
+          "label": "S",
+          "features": [
+            0.0,
+            0.13603544245100122,
+            0.0,
+            0.6,
+            0.0,
+            0.0,
+            5.0,
+            11.0,
+            0.0,
+            0.24397273361682892
+          ]
+        },
+        {
+          "id": "B0711M3FBS",
+          "title": "Skechers Men's Go Walk Max-Athletic Air Mesh Slip on Walkking Shoe Sneaker,Charcoal,8.5 M US",
+          "label": "I",
+          "features": [
+            0.32406587634790734,
+            0.14691370817798055,
+            0.6,
+            0.8,
+            0.0,
+            0.0,
+            5.0,
+            19.0,
+            0.0,
+            0.4245304465293884
+          ]
+        },
+        {
+          "id": "B071NZZW47",
+          "title": "adidas Men's Adilette Comfort Slides Sandal, Black/Black/White, 13",
+          "label": "E",
+          "features": [
+            0.07107806476371557,
+            0.015342634366316034,
+            0.2,
+            0.2,
+            0.0,
+            0.0,
+            5.0,
+            10.0,
+            0.0,
+            0.48028507828712463
+          ]
+        },
+        {
+          "id": "B071S6HX9R",
+          "title": "adidas Men's Adilette Shower Slides Collegiate Navy/White/Collegiate Navy 11",
+          "label": "E",
+          "features": [
+            0.08110367901731298,
+            0.02295868265893469,
+            0.2,
+            0.2,
+            0.0,
+            0.0,
+            5.0,
+            10.0,
+            0.0,
+            0.26814669370651245
+          ]
+        },
+        {
+          "id": "B0725RV7G2",
+          "title": "crocs Women's Classic Mule Slate Grey - 9 US Men/ 11 US Women M US",
+          "label": "S",
+          "features": [
+            0.06960410811617897,
+            0.17074912739713602,
+            0.2,
+            0.8,
+            0.0,
+            0.0,
+            5.0,
+            12.0,
+            0.0,
+            0.19806241989135742
+          ]
+        },
+        {
+          "id": "B073PDZTJP",
+          "title": "adidas Men's Alphabounce Slide Sport Sandal, Black/Black, 12 M US",
+          "label": "E",
+          "features": [
+            0.07029639854467953,
+            0.016997845194726677,
+            0.2,
+            0.2,
+            0.0,
+            0.0,
+            5.0,
+            11.0,
+            0.0,
+            0.35035404562950134
+          ]
+        },
+        {
+          "id": "B07CSJ2SMF",
+          "title": "IZOD Men's Memory Foam Sandal, Velcro Adjustable Sport Slide, Size 7 to 12 (Black, numeric_9)",
+          "label": "E",
+          "features": [
+            0.06377851900672053,
+            0.0,
+            0.2,
+            0.0,
+            0.0,
+            0.0,
+            5.0,
+            16.0,
+            1.0,
+            0.37465423345565796
+          ]
+        },
+        {
+          "id": "B07HRP79ND",
+          "title": "Dockers Men's Slide Sandal, Dark Brown, 10 Wide",
+          "label": "E",
+          "features": [
+            0.08507262241966859,
+            0.008386641074364612,
+            0.2,
+            0.2,
+            0.0,
+            0.0,
+            5.0,
+            9.0,
+            0.0,
+            0.5284013748168945
+          ]
+        },
+        {
+          "id": "B07PYYS576",
+          "title": "Under Armour Men's Ignite VI SL Slide Sandal, Black (003)/Black, 12 M US",
+          "label": "E",
+          "features": [
+            0.07217570969146166,
+            0.015364641818374396,
+            0.2,
+            0.2,
+            0.0,
+            0.0,
+            5.0,
+            14.0,
+            0.0,
+            0.40811043977737427
+          ]
+        }
+      ]
+    },
+    {
+      "query": "noodle and boo hair spray",
+      "candidates": [
+        {
+          "id": "B000QU5QIU",
+          "title": "Noodle & Boo Essential Care Kit",
+          "label": "I",
+          "features": [
+            0.0,
+            0.014306431353981448,
+            0.4,
+            0.6,
+            0.0,
+            0.0,
+            5.0,
+            5.0,
+            0.0,
+            0.6678202748298645
+          ]
+        },
+        {
+          "id": "B000YZ0YSY",
+          "title": "Kenra Volume Spray Hair Spray #25, 55% VOC, Packaging May Vary (2-Pack) (16-Ounce)",
+          "label": "S",
+          "features": [
+            0.46627858541374356,
+            0.022800599728119493,
+            0.4,
+            0.2,
+            0.0,
+            0.0,
+            5.0,
+            14.0,
+            0.0,
+            0.25190526247024536
+          ]
+        },
+        {
+          "id": "B0010LB246",
+          "title": "Noodle & Boo Super Soft Moisturizing Lotion for Daily Baby Care, 16 Fl Oz",
+          "label": "I",
+          "features": [
+            0.0,
+            0.100202614961967,
+            0.4,
+            0.8,
+            0.0,
+            0.0,
+            5.0,
+            13.0,
+            0.0,
+            0.6700875759124756
+          ]
+        },
+        {
+          "id": "B0010OKF7S",
+          "title": "Sebastian Shaper Hairspray 10.6oz.",
+          "label": "S",
+          "features": [
+            0.0,
+            0.019509487064551332,
+            0.0,
+            0.2,
+            0.0,
+            0.0,
+            5.0,
+            5.0,
+            0.0,
+            0.37656599283218384
+          ]
+        },
+        {
+          "id": "B0035UTPN0",
+          "title": "Noodle & Boo Soothing Baby Body Wash for Gentle Baby Care, 16 Fl oz",
+          "label": "I",
+          "features": [
+            0.0,
+            0.018879768376775578,
+            0.4,
+            0.6,
+            0.0,
+            0.0,
+            5.0,
+            12.0,
+            0.0,
+            0.6167851090431213
+          ]
+        },
+        {
+          "id": "B0037ZHI46",
+          "title": "Noodle & Boo Room Spray, 7.4 Fl Oz",
+          "label": "I",
+          "features": [
+            0.27775483897643977,
+            0.031084119996951473,
+            0.6,
+            0.6,
+            0.0,
+            0.0,
+            5.0,
+            8.0,
+            0.0,
+            0.7743213176727295
+          ]
+        },
+        {
+          "id": "B003UI1VDO",
+          "title": "Noodle & Boo Reed Diffuser, 3.4 Fl Oz",
+          "label": "I",
+          "features": [
+            0.0,
+            0.028642029755560985,
+            0.4,
+            0.6,
+            0.0,
+            0.0,
+            5.0,
+            8.0,
+            0.0,
+            0.49807971715927124
+          ]
+        },
+        {
+          "id": "B006H7FSDY",
+          "title": "Noodle and Boo Baby Extra Gentle Shampoo for Sensitive Skin, 16 Fl Oz",
+          "label": "I",
+          "features": [
+            0.02458542627307414,
+            0.09835560148481473,
+            0.6,
+            0.8,
+            0.0,
+            0.0,
+            5.0,
+            13.0,
+            0.0,
+            0.6688840985298157
+          ]
+        },
+        {
+          "id": "B007B3T47Y",
+          "title": "Moroccanoil Luminous Hairspray Strong, 10 Fl Oz",
+          "label": "S",
+          "features": [
+            0.0,
+            0.0214991372605989,
+            0.0,
+            0.2,
+            0.0,
+            0.0,
+            5.0,
+            7.0,
+            0.0,
+            0.2594270706176758
+          ]
+        },
+        {
+          "id": "B00IDSJX7M",
+          "title": "Noodle & Boo 2-in-1 Newborn Hair & Baby Body Wash for Baby, Tear Free and Hypoallergenic, 16 Oz",
+          "label": "S",
+          "features": [
+            0.1444974578044848,
+            0.16715955383724979,
+            0.8,
+            0.8,
+            0.0,
+            0.0,
+            5.0,
+            17.0,
+            0.0,
+            0.6684070825576782
+          ]
+        },
+        {
+          "id": "B018LIEDY6",
+          "title": "Noodle & Boo Newborn Gift Set for Baby; Newborn 2-in-1 Hair & Body Wash, Super Soft Baby Lotion",
+          "label": "I",
+          "features": [
+            0.1127524159587698,
+            0.0,
+            0.6,
+            0.4,
+            0.0,
+            0.0,
+            5.0,
+            16.0,
+            0.0,
+            0.6206406950950623
+          ]
+        },
+        {
+          "id": "B074R2JYP6",
+          "title": "Noodle and Boo Baby Laundry Essentials Ultra-Fresh Linen Mist",
+          "label": "I",
+          "features": [
+            0.033038196795549785,
+            0.02388530419241026,
+            0.6,
+            0.6,
+            0.0,
+            0.0,
+            5.0,
+            10.0,
+            0.0,
+            0.5979662537574768
+          ]
+        },
+        {
+          "id": "B074R3375P",
+          "title": "Noodle & Boo Baby Laundry Essentials Baby Laundry Essentials Gift Set",
+          "label": "I",
+          "features": [
+            0.0,
+            0.0173510637236124,
+            0.4,
+            0.6,
+            0.0,
+            0.0,
+            5.0,
+            7.0,
+            0.0,
+            0.5442447662353516
+          ]
+        },
+        {
+          "id": "B074R3JQSD",
+          "title": "Noodle & Boo Baby Laundry Essentials Ultra-Soft Fabric Conditioner",
+          "label": "I",
+          "features": [
+            0.0,
+            0.017756720575155503,
+            0.4,
+            0.6,
+            0.0,
+            0.0,
+            5.0,
+            9.0,
+            0.0,
+            0.5443556308746338
+          ]
+        },
+        {
+          "id": "B07DNXTCK7",
+          "title": "Noodle & Boo Ultra Safe Laundry Essentials Laundry detergent, 100 Fl Oz",
+          "label": "I",
+          "features": [
+            0.0,
+            0.024136651461274233,
+            0.4,
+            0.6,
+            0.0,
+            0.0,
+            5.0,
+            10.0,
+            0.0,
+            0.5935107469558716
+          ]
+        },
+        {
+          "id": "B0814B2RYQ",
+          "title": "Noodle & Boo Moisturizing Conditioning Hair Polish Detangler for Newborn and Baby, 16 fl. oz.",
+          "label": "E",
+          "features": [
+            0.16903537651499467,
+            0.20040849536488126,
+            0.8,
+            0.8,
+            0.0,
+            0.0,
+            5.0,
+            14.0,
+            0.0,
+            0.5646945238113403
+          ]
+        }
+      ]
+    },
+    {
+      "query": "t56 transmission",
+      "candidates": [
+        {
+          "id": "B000CN956K",
+          "title": "Energy Suspension- 3.1108G GM TRANSMISSION MOUNT",
+          "label": "C",
+          "features": [
+            0.45230105297991624,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            7.0,
+            0.0,
+            0.38863563537597656
+          ]
+        },
+        {
+          "id": "B000CNAXDO",
+          "title": "Energy Suspension 3.1108R Transmission Mount for GM",
+          "label": "C",
+          "features": [
+            0.39585664276543336,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            8.0,
+            0.0,
+            0.3601841330528259
+          ]
+        },
+        {
+          "id": "B0012P0HU0",
+          "title": "GM Genuine Parts 12530278 Manual Transmission Output Shaft Seal",
+          "label": "C",
+          "features": [
+            0.38305284040429755,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            9.0,
+            0.0,
+            0.3356541395187378
+          ]
+        },
+        {
+          "id": "B002RPJ390",
+          "title": "Tremec 2-3-6041X 31 Spline Slip Yoke",
+          "label": "I",
+          "features": [
+            0.0,
+            0.17545446968335812,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            2.0,
+            8.0,
+            0.0,
+            0.242349311709404
+          ]
+        },
+        {
+          "id": "B0071IFJZU",
+          "title": "Trans-Dapt Performance 6549 Transmission Crossmember Kit Universal Supports 700R4/4L60E/T56 Trans. Fits 26-36 in. Framerail Width 3 in. Drop Distance Polyurethane Pads Transmission Crossmember Kit",
+          "label": "E",
+          "features": [
+            0.41101429542745005,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            23.0,
+            0.0,
+            0.4285915195941925
+          ]
+        },
+        {
+          "id": "B008SA69DG",
+          "title": "Energy Suspension 3.1158G Gm Transmission Mount - Short",
+          "label": "I",
+          "features": [
+            0.4307901241706444,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            8.0,
+            0.0,
+            0.35579001903533936
+          ]
+        },
+        {
+          "id": "B00MR48BU8",
+          "title": "Muzzys T56 Manual Transmission Wire Harness Connector Pigtail Set: Back Up Lamp, Reverse Lockout Solenoid, VSS Vehicle Speed Sensor FITS GM LS1, LT1",
+          "label": "C",
+          "features": [
+            0.2888180476354882,
+            0.0,
+            1.0,
+            0.5,
+            0.0,
+            0.0,
+            2.0,
+            23.0,
+            0.0,
+            0.457028329372406
+          ]
+        },
+        {
+          "id": "B00UZ7OW0C",
+          "title": "Tremec T56 Bronze Shift Fork Pad Kit",
+          "label": "C",
+          "features": [
+            0.0,
+            0.2545586267072559,
+            0.5,
+            1.0,
+            0.0,
+            0.0,
+            2.0,
+            7.0,
+            0.0,
+            0.42175018787384033
+          ]
+        },
+        {
+          "id": "B01MT214VU",
+          "title": "GM 4L60E, 4L65E LS1 LS2 LS3 LS6 2800-3200 STALL SPEED TORQUE CONVERTER",
+          "label": "I",
+          "features": [
+            0.0,
+            0.6329484179767045,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            2.0,
+            13.0,
+            1.0,
+            0.26553234457969666
+          ]
+        },
+        {
+          "id": "B01N7R8M32",
+          "title": "T04 .63AR 500+HP 12PC TWIN TURBO CHARGER+MANIFOLD KIT FOR CHEVY SMALL BLOCK SBC",
+          "label": "I",
+          "features": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            15.0,
+            0.0,
+            0.24273942410945892
+          ]
+        },
+        {
+          "id": "B07N7SK75H",
+          "title": "Bellhousing, GM LS Engine T56 Transmission",
+          "label": "C",
+          "features": [
+            0.5545334131573756,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0,
+            2.0,
+            6.0,
+            0.0,
+            0.8027764558792114
+          ]
+        },
+        {
+          "id": "B07VPS4BFB",
+          "title": "HPI 97-06 LS1 STANDALONE Wire Harness 4.8 5.3 6.0 VORTEC w/60A Relay (Drive by Cable) (RED/Blue PCM) & EV1 Fuel Injector CONNECTORS (T56 (Non Electric) DBC) (T56 (Non Electric) DBC)",
+          "label": "C",
+          "features": [
+            0.0,
+            0.0,
+            0.5,
+            0.5,
+            0.0,
+            0.0,
+            2.0,
+            31.0,
+            0.0,
+            0.38622546195983887
+          ]
+        },
+        {
+          "id": "B087WRL7VZ",
+          "title": "WMPHE Standalone Wiring Harness, Professional Engine Wiring Harness with 4L60E, Compatible with DBC LS1 4.8 5.3 6.0 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 ev1-Injector Plug and 3 Pin MAF",
+          "label": "I",
+          "features": [
+            0.0,
+            0.14605860234705287,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            2.0,
+            33.0,
+            0.0,
+            0.2792511284351349
+          ]
+        },
+        {
+          "id": "B087YM249C",
+          "title": "ICT Billet LT Gen V Manual Transmission Spacer .375\" 3/8\" T56 TR-6060 to L82 L83 L84 L8B 5.3L Truck LT Engine Gen 5 551835-375FL",
+          "label": "C",
+          "features": [
+            0.2625351885528908,
+            0.20499578407740313,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            2.0,
+            25.0,
+            0.0,
+            0.6026371121406555
+          ]
+        },
+        {
+          "id": "B0939VYMFK",
+          "title": "LS Engine Transmission 4L60e Bell Housing Bolts Kit T56 LS1 LM7 LR4 LQ4 LS6 L59 LQ9 LM4 L33",
+          "label": "C",
+          "features": [
+            0.42716597211987073,
+            0.3246150116242954,
+            1.0,
+            0.5,
+            0.0,
+            0.0,
+            2.0,
+            18.0,
+            0.0,
+            0.5155608654022217
+          ]
+        },
+        {
+          "id": "B099F2TYTK",
+          "title": "TEKKOAUTO T56 Manual Bellhousing Transmission Clutch Housing 92142856 Compatible with F-Body Pontiac Chevy Firebird GTO LS1 LS2 T56 12453263 1386-212-005",
+          "label": "C",
+          "features": [
+            0.3883553291932474,
+            0.0,
+            1.0,
+            0.5,
+            0.0,
+            0.0,
+            2.0,
+            22.0,
+            0.0,
+            0.5850242376327515
+          ]
+        }
+      ]
+    }
+  ],
+  "models": {
+    "lexical": {
+      "sha256": "07bc1a36c7c9ec97be54fad4a693614394b1d09ae82923f28e5aae35b1f98692",
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "hybrid": {
+      "sha256": "bccbac354be6e546e74b9a4375c95d1ffc5ab1cb69fa4f0d22554d812e88aa05",
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  },
+  "study": {
+    "queries": 2000,
+    "scores": {
+      "Lexical LambdaMART": {
+        "ndcg": 0.699597199682784,
+        "first_bad": 0.1545
+      },
+      "LambdaMART + MiniLM": {
+        "ndcg": 0.7148777954063514,
+        "first_bad": 0.129
+      }
+    }
+  }
+}
