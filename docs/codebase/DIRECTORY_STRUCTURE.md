@@ -18,7 +18,6 @@
 | `configs/smoke.json` | Small CPU-first experiment settings; not a completed experiment. |
 | `examples/README.md` | Generic consumer commands and future VoiceCart adapter boundary. |
 | `security/` | Focused coverage, scan triage and limits. |
-| `interview-preparation/` | Shared evidence and two role-specific preparation tracks. |
 | `reports/` | Actual validation outcomes and source snapshot; no invented performance. |
 
 `.venv/` is local tooling. `.local/` contains recovered package-cache wheels and tool

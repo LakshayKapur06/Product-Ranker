@@ -12,4 +12,5 @@ artifacts/
 .env
 .secrets/
 outputs/
+/interview-preparation/
 *.log

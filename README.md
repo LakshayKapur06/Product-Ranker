@@ -10,6 +10,8 @@ A reusable Python library and CLI for ordering already-qualified products agains
 Select one of four held-out ESCI queries and choose **Compare rankings**. The two trained
 LightGBM rankers score identical candidates live. The input feature vectors were exported
 ahead of time for the fixed examples, including the frozen MiniLM title similarity.
+Compare the top three products and their relevance judgments, then expand the full
+candidate table to see how each product moved.
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -46,7 +48,6 @@ The [machine-readable check results](reports/verification.json) record the origi
 - [Source map and walkthroughs](docs/codebase/START_HERE.md)
 - [Detailed design and evaluation contract](PROJECT_PLAN.md)
 - [Focused security review](security/SECURITY_REVIEW.md)
-- [Two-track interview preparation](interview-preparation/00_START_HERE.md)
 - [Generic consumer / future VoiceCart integration](examples/README.md)
 - [Training-size study and final held-out comparison](reports/ESCI_FOLLOWUP.md)
 - [Matched MiniLM comparison and CPU serving cost](reports/ESCI_MINILM.md)

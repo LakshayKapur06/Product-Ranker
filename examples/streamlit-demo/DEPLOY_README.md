@@ -1,6 +1,8 @@
 # Adaptive Product Ranking
 
-Streamlit demonstration of two fitted LambdaMART rankers on the same Amazon Science ESCI candidates. Select a query and press **Compare rankings**. Both sets of trained trees run on demand. The lexical inputs and the MiniLM title similarity were computed offline for four fixed benchmark queries. The demo displays human ESCI judgments and NDCG@10 for each query.
+Streamlit demonstration of two fitted LambdaMART rankers on the same Amazon Science ESCI candidates. Select a query and press **Compare rankings**. The demo shows the top three products from each model, the human relevance judgments and how far each product moved. Expand **Inspect all candidates** to check the complete ranking.
+
+For a live walkthrough, start with **small utility trailer for car**, then choose **noodle and boo hair spray** to show a case where the hybrid scores lower. Both sets of trained trees run on demand. The lexical inputs and the MiniLM title similarity were computed offline for the four benchmark queries.
 
 ## Run locally
 

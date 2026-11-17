@@ -80,7 +80,7 @@ def build(output: Path) -> None:
 
     report = read_json(RUN / "results.json")
     output.mkdir(parents=True)
-    for name in ("streamlit_app.py", "ranking_core.py", "requirements.txt", "packages.txt"):
+    for name in ("streamlit_app.py", "demo.css", "ranking_core.py", "requirements.txt", "packages.txt"):
         copyfile(SOURCE / name, output / name)
     copyfile(SOURCE / "DEPLOY_README.md", output / "README.md")
     copyfile(ROOT / "src" / "product_ranker" / "metrics.py", output / "metrics.py")

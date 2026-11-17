@@ -91,7 +91,7 @@ The CLI demo ranked 16 judged products for “t56 transmission.” The response 
 
 The result supports the graded ranker for ordered product lists in this offline English/US evaluation. The first-result evidence is more limited. That matters for a voice host, which may surface one item. Static inference is the measured top-three simulation reference. A live integration would need its own evaluation of retrieved candidates and user outcomes. The [MiniLM follow-up](ESCI_MINILM.md) reuses this test panel to measure the effect of adding a frozen title-similarity feature.
 
-For a short demonstration, show the learning curve, the paired held-out comparison, then the JSON demo. Close with the specific difference between ranking several products well and choosing one first result, using the first C/I interval and the bandit result. [Viva questions](../interview-preparation/08_MOCK_INTERVIEWS_AND_REVISION.md#questions-a-professor-may-ask-about-the-training-size-study)
+For a short demonstration, show the learning curve, the paired held-out comparison, then the JSON demo. Close with the specific difference between ranking several products well and choosing one first result, using the first C/I interval and the bandit result.
 
 ## Reproduce the study
 
