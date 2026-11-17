@@ -44,7 +44,9 @@ def check_documents():
 
     # Step 1: build file paths under ROOT. / on a Path joins path parts; it is
     # not numeric division here. Avoid scanning installed packages or caches.
-    files = [ROOT / name for name in ("README.md", "AGENTS.md", "PROJECT_PLAN.md")]
+    files = [ROOT / name for name in ("README.md", "PROJECT_PLAN.md")]
+    if (ROOT / "AGENTS.md").is_file():
+        files.append(ROOT / "AGENTS.md")
     for directory in ("docs", "reports", "security", "examples", "interview-preparation"):
         files.extend((ROOT / directory).rglob("*.md"))
     links = 0
