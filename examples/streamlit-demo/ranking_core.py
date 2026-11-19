@@ -3,17 +3,25 @@
 import hashlib
 import json
 
-import lightgbm as lgb
-import numpy as np
 from metrics import query_metrics
 
 ARMS = {"Lexical LambdaMART": "lexical", "LambdaMART + MiniLM": "hybrid"}
 LABELS = {"E": "Exact", "S": "Substitute", "C": "Complement", "I": "Irrelevant"}
 
 
-def load_demo(root):
+def read_demo_data(root):
+    """Read the bundled study summary and candidate features."""
+    return json.loads((root / "demo_data.json").read_text(encoding="utf-8"))
+
+
+def load_demo(root, *, data=None):
     """Load fixed local model filenames, verifying the exported tree bytes."""
-    data = json.loads((root / "demo_data.json").read_text(encoding="utf-8"))
+    # The page can render its study summary before these scientific imports.
+    import lightgbm as lgb
+    import numpy as np
+
+    if data is None:
+        data = read_demo_data(root)
     cases = data["cases"]
     if not 1 <= len(cases) <= 8 or len({case["query"] for case in cases}) != len(cases):
         raise ValueError("invalid demo cases")
@@ -42,6 +50,8 @@ def load_demo(root):
 
 def rank_case(case, model):
     """Score one fixed case; use product ID to break ties like offline evaluation."""
+    import numpy as np
+
     tree, columns = model
     rows = case["candidates"]
     matrix = np.asarray([r["features"] for r in rows], dtype=float)

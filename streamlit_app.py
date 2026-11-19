@@ -4,7 +4,7 @@ from html import escape
 from pathlib import Path
 
 import streamlit as st
-from ranking_core import ARMS, load_demo, rank_case
+from ranking_core import ARMS, load_demo, rank_case, read_demo_data
 
 ROOT = Path(__file__).resolve().parent
 LEXICAL, HYBRID = ARMS
@@ -19,9 +19,15 @@ st.set_page_config(page_title="Adaptive Product Ranking", layout="wide")
 
 
 @st.cache_resource
+def demo_data():
+    """Keep the small, read-only benchmark data available across reruns."""
+    return read_demo_data(ROOT)
+
+
+@st.cache_resource
 def demo_resources():
-    """Share the read-only trees and benchmark inputs across page reruns."""
-    return load_demo(ROOT)
+    """Share the validated trees and inputs across page reruns."""
+    return load_demo(ROOT, data=demo_data())
 
 
 def render_intro(study):
@@ -40,8 +46,12 @@ def render_intro(study):
             """
         )
 
+    # Style-only calls go to Streamlit's separate event container. Keep the
+    # first visible markup in the same element as its CSS to avoid a flash.
+    stylesheet = (ROOT / "demo.css").read_text(encoding="utf-8")
     st.html(
         f"""
+        <style>{stylesheet}</style>
         <header class="rank-hero">
             <div class="hero-copy">
                 <h1>Adaptive Product Ranking</h1>
@@ -203,16 +213,20 @@ def render_evidence(study):
     )
 
 
-st.html(ROOT / "demo.css")
-
 try:
-    cases, models, study = demo_resources()
+    study = demo_data()["study"]
+    render_intro(study)
 except (KeyError, OSError, ValueError, RuntimeError):
     st.title("Adaptive Product Ranking")
+    st.error("The benchmark data could not load. Refresh the page or check the deployment files.")
+    st.stop()
+
+try:
+    cases, models, _ = demo_resources()
+except (KeyError, OSError, ValueError, RuntimeError):
     st.error("The ranking models could not load. Refresh the page or check the deployment logs.")
     st.stop()
 
-render_intro(study)
 st.header("Compare two rankers", anchor="compare-two-rankers")
 with st.form("compare", border=False):
     controls, action = st.columns([3, 1], vertical_alignment="bottom")

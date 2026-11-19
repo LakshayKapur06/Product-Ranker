@@ -82,6 +82,8 @@ def build(output: Path) -> None:
     output.mkdir(parents=True)
     for name in ("streamlit_app.py", "demo.css", "ranking_core.py", "requirements.txt", "packages.txt"):
         copyfile(SOURCE / name, output / name)
+    (output / ".streamlit").mkdir()
+    copyfile(ROOT / ".streamlit" / "config.toml", output / ".streamlit" / "config.toml")
     copyfile(SOURCE / "DEPLOY_README.md", output / "README.md")
     copyfile(ROOT / "src" / "product_ranker" / "metrics.py", output / "metrics.py")
     source_license = ROOT / "esci-data-main"
