@@ -18,13 +18,13 @@ LABEL_STYLES = {
 st.set_page_config(page_title="Adaptive Product Ranking", layout="wide")
 
 
-@st.cache_resource
+@st.cache_resource(show_spinner=False)
 def demo_data():
     """Keep the small, read-only benchmark data available across reruns."""
     return read_demo_data(ROOT)
 
 
-@st.cache_resource
+@st.cache_resource(show_spinner="Loading ranking models…")
 def demo_resources():
     """Share the validated trees and inputs across page reruns."""
     return load_demo(ROOT, data=demo_data())
@@ -55,14 +55,14 @@ def render_intro(study):
         <header class="rank-hero">
             <div class="hero-copy">
                 <h1>Adaptive Product Ranking</h1>
-                <p>Can a better order put the right product first?</p>
-                <a href="#compare-two-rankers">Explore the rankings <span aria-hidden="true">↓</span></a>
+                <p>See how lexical matching and MiniLM reorder the same products for a held-out shopping query.</p>
+                <a href="#compare-two-rankers">Explore the rankings</a>
             </div>
             <div class="hero-study">
                 <h2>Held-out performance</h2>
                 <p>Mean NDCG@10 over {study["queries"]:,} ESCI queries</p>
                 {"".join(bars)}
-                <div class="study-scale" aria-hidden="true"><span>0</span><span>1</span></div>
+                <div class="study-scale" aria-hidden="true"><span>0</span><span>0.5</span><span>1</span></div>
             </div>
         </header>
         """

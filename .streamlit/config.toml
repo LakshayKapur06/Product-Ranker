@@ -1,6 +1,9 @@
 [theme]
-base = "light"
-primaryColor = "#4e318a"
-backgroundColor = "#f7f7fc"
-secondaryBackgroundColor = "#eee9f7"
-textColor = "#211c38"
+base = "dark"
+primaryColor = "#7bd8c6"
+backgroundColor = "#171614"
+secondaryBackgroundColor = "#242320"
+textColor = "#f4f3ef"
+linkColor = "#a1e3d5"
+borderColor = "#514e47"
+showWidgetBorder = true
